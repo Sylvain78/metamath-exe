@@ -23,7 +23,7 @@ long g_rawArgs = 0;
 pntrString_def(g_fullArg);
 vstring_def(g_fullArgString); // g_fullArg as one string
 vstring_def(g_commandPrompt);
-vstring_def(g_commandLine);
+char *g_commandLine = NULL;
 long g_showStatement = 0;
 vstring_def(g_logFileName);
 vstring_def(g_texFileName);

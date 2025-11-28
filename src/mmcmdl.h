@@ -35,7 +35,7 @@ extern vstring g_fullArgString; /*!< g_fullArg as one string */
  * enter a new command.  For example 'MM>'.
  */
 extern vstring g_commandPrompt;
-extern vstring g_commandLine;
+extern char *g_commandLine;
 extern long g_showStatement;
 extern vstring g_logFileName;
 extern vstring g_texFileName;
